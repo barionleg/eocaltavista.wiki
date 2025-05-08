@@ -16,6 +16,22 @@ https://barionleg.github.io/eocaltavista/indexIO.html
 ![image](https://github.com/barionleg/eocaltavista/assets/102619282/096e4e40-9202-44f4-a4ea-6ffa7742130b)
 
 
+___
+___
+
+## 255 51 0 
+
+mm
+
+# rgb Å kelvin ©° & bla©kBodytool
+
+https://barionleg.github.io/2D-Barcode/rgbakelvinc.html
+
+![image](https://github.com/user-attachments/assets/15993ac1-d149-4470-986f-584c6a1771f7)
+
+___
+___
+
 
 # bit byte gegabyte & other calculators
 
