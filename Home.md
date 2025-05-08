@@ -1,5 +1,8 @@
 [Welcome to the eocaltavista wiki!](https://github.com/barionleg/eocaltavista/wiki/)
 
+<img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="100"/>
+
+
 # Energy and radiation wavelength
 
 https://barionleg.github.io/eocaltavista/indexIO.html
