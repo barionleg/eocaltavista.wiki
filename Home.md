@@ -2,6 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="100"/>
 
+### to view enlarged [EM SPECTRUM TAVLAN](https://barionleg.github.io/cka_cky_115/spectrzoom/index.html)
 
 # Energy and radiation wavelength
 
