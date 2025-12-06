@@ -1,5 +1,7 @@
 [Welcome to the eocaltavista wiki!](https://github.com/barionleg/eocaltavista/wiki/)
 
+dedicated to first ⚕ medical insurance sience ©1783 by EiRACLY (my genetic GrandParant) Nordic (H²orDic) & ECOHOMICA mader with Impératrice ECA_TERINN_E  = genetic contact of my roots "oppa_A_Я had a sex with ommA, & thats it?!" No uPpdates needed? or somebody think to devide omma from oppa_A_Я?
+
 <img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="100"/>
 
 ### to view enlarged [EM SPECTRUM TAVLAN](https://barionleg.github.io/cka_cky_115/spectrzoom/index.html)
