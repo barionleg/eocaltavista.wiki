@@ -34,6 +34,13 @@ källan:  https://www.spectrumwiki.com/Index.aspx
 
 # [Нейрофотоника: оптические методы исследования и управления мозгом](https://ufn.ru/ru/articles/2015/4/c/)
 
+https://aibolem.github.io/html-midi-player/
+
+# [html-midi-player](https://aibolem.github.io/html-midi-player/)
+
+<img width="401" height="267" alt="image" src="https://github.com/user-attachments/assets/44360e6b-e0f8-4fe6-991d-31377a76f735" />
+
+
 ჰერაკლოგლიფების გარდა სუმერული ანუ სიმერული დიალექტი ძიალექტი გვაძლევს სხვა სინთეზებსაც, რაზედაც ვისურვებდი რეალურ საუბარში ამ საკითხების წარმოჩენას, ჩემს მეგობარ ნათესლავებთან ბაზირებულნი ნოტეს კლუბები ... თუმცა ჟარგონის განვითარებამ მათი მეტყველება მცდარ ნაპირებისაკენ გარეკა, მაგრამ იმედია ყოლიფერი მოკვარახჭინდება gau?
 
 ილაკიბზიკი
