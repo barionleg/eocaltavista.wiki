@@ -1,5 +1,7 @@
 [Welcome to the eocaltavista wiki!](https://github.com/barionleg/eocaltavista/wiki/)
 
+lokalt:  G:\Clones_github\eocaltavista
+
 https://numeropedia.fandom.com/wiki/User:Cardiffelectric
 
  
