@@ -28,7 +28,7 @@ källan:  https://www.spectrumwiki.com/Index.aspx
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/46eff31a-4cd0-4f4f-b234-bd1fc1542ad6" />
 
-https://www.ntia.gov = vog.aiTИ ვოდა ი ტი.
+[ntia.gov](https://www.ntia.gov/topics/data-central) = vog.aiTИ ვოდა ი ტი.
 
 ჰერაკლოგლიფების გარდა სუმერული ანუ სიმერული დიალექტი ძიალექტი გვაძლევს სხვა სინთეზებსაც, რაზედაც ვისურვებდი რეალურ საუბარში ამ საკითხების წარმოჩენას, ჩემს მეგობარ ნათესლავებთან ბაზირებულნი ნოტეს კლუბები ... თუმცა ჟარგონის განვითარებამ მათი მეტყველება მცდარ ნაპირებისაკენ გარეკა, მაგრამ იმედია ყოლიფერი მოკვარახჭინდება gau?
 
