@@ -24,6 +24,8 @@ https://barionleg.github.io/eocaltavista/files/ntia-us-frequency-allocations.pdf
 
 https://github.com/barionleg/eocaltavista/files/ntia-us-frequency-allocations.pdf
 
+källan:  https://www.spectrumwiki.com/Index.aspx
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/46eff31a-4cd0-4f4f-b234-bd1fc1542ad6" />
 
 
