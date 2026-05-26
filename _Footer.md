@@ -40,6 +40,10 @@ https://aibolem.github.io/html-midi-player/
 
 <img width="401" height="267" alt="image" src="https://github.com/user-attachments/assets/44360e6b-e0f8-4fe6-991d-31377a76f735" />
 
+<img width="401" height="267" alt="image" src="https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=4478811_NPh-001-011010-g001.jpg">
+
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4478811/
+
 
 ჰერაკლოგლიფების გარდა სუმერული ანუ სიმერული დიალექტი ძიალექტი გვაძლევს სხვა სინთეზებსაც, რაზედაც ვისურვებდი რეალურ საუბარში ამ საკითხების წარმოჩენას, ჩემს მეგობარ ნათესლავებთან ბაზირებულნი ნოტეს კლუბები ... თუმცა ჟარგონის განვითარებამ მათი მეტყველება მცდარ ნაპირებისაკენ გარეკა, მაგრამ იმედია ყოლიფერი მოკვარახჭინდება gau?
 
