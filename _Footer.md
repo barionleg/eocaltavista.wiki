@@ -22,6 +22,8 @@ ___
 
 https://barionleg.github.io/eocaltavista/files/ntia-us-frequency-allocations.pdf
 
+lokalt:  H:\Users\*2\Pictures\Solar Audio\spactrum\us-frequency-allocations
+
 https://github.com/barionleg/eocaltavista/files/ntia-us-frequency-allocations.pdf
 
 källan:  https://www.spectrumwiki.com/Index.aspx
@@ -29,6 +31,8 @@ källan:  https://www.spectrumwiki.com/Index.aspx
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/46eff31a-4cd0-4f4f-b234-bd1fc1542ad6" />
 
 [ntia.gov](https://www.ntia.gov/topics/data-central) = vog.aiTИ ვოდა ი ტი.
+
+# [Нейрофотоника: оптические методы исследования и управления мозгом](https://ufn.ru/ru/articles/2015/4/c/)
 
 ჰერაკლოგლიფების გარდა სუმერული ანუ სიმერული დიალექტი ძიალექტი გვაძლევს სხვა სინთეზებსაც, რაზედაც ვისურვებდი რეალურ საუბარში ამ საკითხების წარმოჩენას, ჩემს მეგობარ ნათესლავებთან ბაზირებულნი ნოტეს კლუბები ... თუმცა ჟარგონის განვითარებამ მათი მეტყველება მცდარ ნაპირებისაკენ გარეკა, მაგრამ იმედია ყოლიფერი მოკვარახჭინდება gau?
 
