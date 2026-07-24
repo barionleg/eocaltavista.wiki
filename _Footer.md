@@ -58,6 +58,14 @@ https://github.com/barionleg/True-Color-NIR-Camera/wiki
 ___
 ___
 
+https://barionleg.github.io/eocaltavista/note_freq.html
+
+[<img width="927" height="390" alt="image" src="https://github.com/user-attachments/assets/9fea971a-5134-4d2e-bec9-38448c70d3f2" />
+](https://barionleg.github.io/eocaltavista/note_freq.html)
+
+___
+___
+
 ჰერაკლოგლიფების გარდა სუმერული ანუ სიმერული დიალექტი ძიალექტი გვაძლევს სხვა სინთეზებსაც, რაზედაც ვისურვებდი რეალურ საუბარში ამ საკითხების წარმოჩენას, ჩემს მეგობარ ნათესლავებთან ბაზირებულნი ნოტეს კლუბები ... თუმცა ჟარგონის განვითარებამ მათი მეტყველება მცდარ ნაპირებისაკენ გარეკა, მაგრამ იმედია ყოლიფერი მოკვარახჭინდება gau?
 
 ილაკიბზიკი
