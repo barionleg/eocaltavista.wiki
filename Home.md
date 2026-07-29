@@ -60,3 +60,13 @@ ___
 https://barionleg.github.io/2D-Barcode/BJ_All_TEST_Mols_1600.txt
 
 ![image](https://github.com/user-attachments/assets/7ae19b9a-0d6a-40fa-86e8-8b9d0cd3c4db)
+
+___
+___
+
+https://aibolem.github.io/dbrein/Cosmic_Barcodes_en.html
+
+
+https://barionleg.github.io/eocaltavista/note_freq.html
+
+
